@@ -1,0 +1,672 @@
+/* furnishing-upgraded.css */
+
+/* ✅ Import acquired.css (base styles) */
+@import "./acquired.css";
+
+/* ===================== */
+/* 🌈 GLOBAL RESETS */
+/* ===================== */
+.page {
+  background-color: #f9fafe;
+  color: #1e1e1e;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===================== */
+/* 🟦 HEADER + BANNER */
+/* ===================== */
+.header {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 14px 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: #5b64e8;
+}
+
+.login-btn {
+  background: transparent;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #f2f3ff;
+  color: #5b64e8;
+  border-color: #ccc;
+}
+
+/* 🟦 Upgrade Banner */
+.upgrade-banner {
+  background: linear-gradient(135deg, #5b64e8 0%, #6b73ec 50%, #7c83f0 100%);
+  padding: 14px 0;
+  color: white;
+  box-shadow: 0 2px 6px rgba(91, 100, 232, 0.25);
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.banner-text {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.btn-banner {
+  background: white;
+  color: #5b64e8;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.btn-banner:hover {
+  background: #f4f4ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+}
+
+/* ===================== */
+/* 🧭 BREADCRUMB */
+/* ===================== */
+.breadcrumb {
+  background: transparent;
+  color: #777;
+  font-size: 13px;
+  margin: 16px 0;
+}
+
+.breadcrumb a {
+  color: #5b64e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb .separator {
+  margin: 0 8px;
+  color: #aaa;
+}
+
+/* ===================== */
+/* 🏠 PROPERTY HEADER */
+/* ===================== */
+.property-header {
+  margin-bottom: 10px;
+}
+
+.property-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.property-date {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===================== */
+/* 🔵 STATUS PROGRESSION */
+/* ===================== */
+.status-progression {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0 32px;
+  gap: 10px;
+}
+
+.status-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.status-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.status-step.completed .status-circle {
+  background: #5b64e8;
+  border-color: #5b64e8;
+  color: white;
+}
+
+.status-text {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #555;
+}
+
+.status-connector {
+  height: 2px;
+  width: 60px;
+  background: #ccc;
+}
+
+.status-connector.completed {
+  background: #5b64e8;
+}
+
+/* ===================== */
+/* 📊 PROPERTY INFO BAR */
+/* ===================== */
+.property-info-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.info-section label {
+  font-size: 12px;
+  color: #777;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.info-section .price {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.furnishing-level {
+  background: #f4f4ff;
+  color: #5b64e8;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* ===================== */
+/* 🧾 TAB HEADER */
+/* ===================== */
+.tabs-header {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 16px;
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  padding: 8px 4px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.tab-button.active {
+  color: #5b64e8;
+  font-weight: 600;
+}
+
+.tab-button.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #5b64e8;
+}
+
+/* ===================== */
+/* 📄 TWO COLUMN LAYOUT */
+/* ===================== */
+.two-column-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ===================== */
+/* 📦 SECTION CARDS */
+/* ===================== */
+.section-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.section-card h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.summary-block {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 20px 24px;
+  border: 1px solid #eee;
+  margin-bottom: 18px;
+}
+
+.summary-inline {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.summary-inline strong {
+  color: #1e1e1e;
+  font-weight: 600;
+}
+
+.expected-rent-section h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.expected-rent-section strong {
+  color: #5b64e8;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ===================== */
+/* 📋 TABLE STYLING */
+/* ===================== */
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.items-table th,
+.items-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.items-table th {
+  background: #f8f8ff;
+  font-weight: 600;
+  color: #333;
+}
+
+.items-table tr:hover {
+  background: #f9f9ff;
+}
+
+/* ===================== */
+/* 🟪 BUTTONS */
+/* ===================== */
+.btn-upgrade {
+  background: #5b64e8;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.btn-upgrade:hover {
+  background: #6b73ec;
+  transform: translateY(-1px);
+}
+
+/* ===================== */
+/* 📱 RESPONSIVE */
+/* ===================== */
+@media (max-width: 900px) {
+  .two-column-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .property-info-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .banner-content {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+/* ===================== */
+/* 🔔 Toast Notification */
+/* ===================== */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #5b64e8;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 2000;
+  font-size: 14px;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast-error {
+  background: #e74c3c;
+}
+
+.toast i {
+  font-size: 16px;
+}
+
+/* 🏠 Fulfilment Rent Field */
+.rent-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px 14px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.rent-input:focus-within {
+  border-color: #5b64e8;
+  box-shadow: 0 0 0 3px rgba(91, 100, 232, 0.1);
+}
+
+.rent-prefix {
+  font-weight: 500;
+  color: #1e1e1e;
+  margin-right: 6px;
+}
+
+.rent-input input {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+  font-size: 15px;
+  color: #333;
+  padding: 2px 0;
+}
+
+.rent-input input::placeholder {
+  color: #aaa;
+}
+
+.rent-suffix {
+  font-size: 14px;
+  color: #777;
+  margin-left: 6px;
+}
+
+/* Remove spinner arrows from number inputs (just in case) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* ===================== */
+/* 💰 Modal Form Fields */
+/* ===================== */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+/* ----- Input with suffix (/month) ----- */
+.input-with-suffix {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px 14px;
+  transition: all 0.2s ease;
+}
+
+.input-with-suffix:focus-within {
+  border-color: #5b64e8;
+  box-shadow: 0 0 0 3px rgba(91, 100, 232, 0.1);
+}
+
+.input-with-suffix input {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+  font-size: 15px;
+  color: #333;
+}
+
+.input-with-suffix input::placeholder {
+  color: #aaa;
+}
+
+.input-suffix {
+  font-size: 14px;
+  color: #777;
+  margin-left: 6px;
+}
+
+/* Remove number arrows (for Safari/Chrome) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* ----- Date Input with Icon ----- */
+.date-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px 14px;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.date-input-wrapper:focus-within {
+  border-color: #5b64e8;
+  box-shadow: 0 0 0 3px rgba(91, 100, 232, 0.1);
+}
+
+.date-input-wrapper i {
+  color: #777;
+  font-size: 14px;
+}
+
+.date-input-wrapper input[type="date"] {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+  font-size: 15px;
+  color: #333;
+}
+
+/* ----- Modal Action Buttons ----- */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: #555;
+  border: 1px solid #ddd;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.btn-cancel:hover {
+  background: #f8f8ff;
+  color: #5b64e8;
+}
+
+.btn-submit {
+  background: #5b64e8;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+  background: #6b73ec;
+  transform: translateY(-1px);
+}
+
+/* ===================== */
+/* 💼 Fulfilment Summary */
+/* ===================== */
+
+.fulfilment-summary {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.fulfilment-summary:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.fulfilment-summary h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.fulfilment-summary .summary-inline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.fulfilment-summary .summary-inline strong {
+  color: #1e1e1e;
+  font-weight: 600;
+}
+
+.fulfilment-summary hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 16px 0;
+}
+
+.fulfilment-summary .total {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+}
+
+.fulfilment-summary .total strong {
+  font-size: 20px;
+  color: #1e1e1e;
+}
+
+.fulfilment-summary .summary-inline span {
+  color: #555;
+}
+
+/* Smooth transition for when card appears */
+.fulfilment-summary {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInCard 0.4s ease forwards;
+}
+
+@keyframes fadeInCard {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
